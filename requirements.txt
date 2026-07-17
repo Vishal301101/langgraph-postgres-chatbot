@@ -1,0 +1,7 @@
+streamlit
+langgraph
+langgraph-checkpoint-postgres
+langchain-huggingface
+psycopg[binary,pool]
+python-dotenv
+psycopg-pool
