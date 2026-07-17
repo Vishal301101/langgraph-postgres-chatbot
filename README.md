@@ -6,9 +6,7 @@ transitioning into AI/GenAI engineering — the focus is less on "call an LLM" a
 infrastructure around it: state persistence, connection resilience, and multi-thread conversation
 management.
 
-**Live demo:** [your-app-name.streamlit.app](https://your-app-name.streamlit.app)
-
-![demo](docs/demo.gif)
+**Live demo:** [https://langgraph-app-chatbot-icnjj3aqxeqyqckktysd5n.streamlit.app/](https://langgraph-app-chatbot-icnjj3aqxeqyqckktysd5n.streamlit.app/)
 
 ---
 
@@ -53,14 +51,14 @@ flowchart TD
 
 ## Tech stack
 
-| Layer | Choice |
-|---|---|
-| Orchestration | LangGraph |
-| LLM | Hugging Face Inference Endpoint (Qwen2.5-7B-Instruct) |
-| State persistence | PostgreSQL (Neon, serverless) via `langgraph-checkpoint-postgres` |
-| Connection handling | `psycopg_pool` |
-| UI | Streamlit |
-| Hosting | Streamlit Community Cloud |
+| Layer               | Choice                                                            |
+| ------------------- | ----------------------------------------------------------------- |
+| Orchestration       | LangGraph                                                         |
+| LLM                 | Hugging Face Inference Endpoint (Qwen2.5-7B-Instruct)             |
+| State persistence   | PostgreSQL (Neon, serverless) via `langgraph-checkpoint-postgres` |
+| Connection handling | `psycopg_pool`                                                    |
+| UI                  | Streamlit                                                         |
+| Hosting             | Streamlit Community Cloud                                         |
 
 ## Features
 
@@ -80,6 +78,7 @@ pip install -r requirements.txt
 ```
 
 Create a `.env` file:
+
 ```bash
 HUGGINGFACEHUB_API_TOKEN=hf_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 POSTGRES_URI=postgresql://user:password@host/dbname?sslmode=require
